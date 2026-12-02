@@ -13,9 +13,22 @@ differences among V1.0, V2.0, V2.1, and V2.2.
 Jesse LaBelle, Inmaculada Martínez-Zarzoso, Ana Maria Santacreu, and Yoto Yotov
 
 ### Paper Citation
-Any use of this dataset should be accompanied with citation of the following paper:
+Any use of this dataset should be accompanied with citation of the newest version of the following paper:
 
-LaBelle, Jesse and Martinez-Zarzoso, Inmaculada and Santacreu, Ana Maria Maria and Yotov, Yoto, Cross-Border Patenting, Globalization, and Development (2023). CESifo Working Paper No. 10850, Available at SSRN: https://ssrn.com/abstract=4676768 or http://dx.doi.org/10.2139/ssrn.4676768
+LaBelle, Jesse, Inmaculada Martínez-Zarzoso, Ana Maria Santacreu, and Yoto V. Yotov. "The Global Geography of Patenting." Working Paper, November 2026. [[PDF]](https://jesselabelle.netlify.app/files/the-global-geography-of-patenting.pdf)
+
+```bibtex
+@unpublished{labelle2026global,
+  title  = {The Global Geography of Patenting},
+  author = {LaBelle, Jesse and Mart{\'i}nez-Zarzoso, Inmaculada and Santacreu, Ana Maria and Yotov, Yoto V.},
+  year   = {2026},
+  month  = nov,
+  note   = {Working Paper},
+  url    = {https://jesselabelle.netlify.app/files/the-global-geography-of-patenting.pdf}
+}
+```
+
+This paper previously circulated under the title "Cross-border Patenting, Globalization, and Development." Please cite the version above instead.
 
 ### Dataset Access
 To access the latest version of this dataset please visit: https://sites.google.com/uji.es/inma-martinez-zarzoso/home/datasets. Past versions of the dataset are available upon request.
