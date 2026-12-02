@@ -1,7 +1,7 @@
 README: Note on Data Import Discrepancies (Stata Versioning)
 Date: October 2025 Software: Stata 15 SE vs. Stata 17 MP
 
-THE LASTEST VERSION OF THE DATASET CAN BE ACCESS HERE: https://sites.google.com/uji.es/inma-martinez-zarzoso/home/datasets
+THE LASTEST VERSION OF THE DATASET CAN BE ACCESS HERE: https://doi.org/10.7910/DVN/DBYVJY
 
 Overview
 This document addresses minor discrepancies between the first publicly available INPACT-S v1.0 and the same data produced with the code in this repository
