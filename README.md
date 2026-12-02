@@ -20,7 +20,7 @@ LaBelle, Jesse, Inmaculada Martínez-Zarzoso, Ana Maria Santacreu, and Yoto V. Y
 This paper previously circulated under the title "Cross-border Patenting, Globalization, and Development." Please cite the version above instead.
 
 ### Dataset Access
-To access the latest version of this dataset please visit: https://sites.google.com/uji.es/inma-martinez-zarzoso/home/datasets. Past versions of the dataset are available upon request.
+The latest version of INPACT-S is available for download here: [[DATASET]](https://sites.google.com/uji.es/inma-martinez-zarzoso/home/datasets). Past versions are available upon request.
 
 ---
 
