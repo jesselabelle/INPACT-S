@@ -15,7 +15,7 @@ Jesse LaBelle, Inmaculada Martínez-Zarzoso, Ana Maria Santacreu, and Yoto Yotov
 ### Paper Citation
 Any use of this dataset should be accompanied with citation of the newest version of the following paper:
 
-LaBelle, Jesse, Inmaculada Martínez-Zarzoso, Ana Maria Santacreu, and Yoto V. Yotov. "The Global Geography of Patenting." Working Paper, November 2026. Available at: https://jesselabelle.netlify.app/files/the-global-geography-of-patenting.pdf
+LaBelle, Jesse, Inmaculada Martínez-Zarzoso, Ana Maria Santacreu, and Yoto V. Yotov. "The Global Geography of Patenting." Working Paper, November 2026. [[PDF]](https://jesselabelle.netlify.app/files/the-global-geography-of-patenting.pdf)
 
 This paper previously circulated under the title "Cross-border Patenting, Globalization, and Development." Please cite the version above instead.
 
